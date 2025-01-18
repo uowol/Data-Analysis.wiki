@@ -9,8 +9,8 @@
 7. **[대응표본 가설 검정](https://github.com/uowol/Kaggle-Data-Analysis/wiki/1.7.-%EB%8C%80%EC%9D%91%ED%91%9C%EB%B3%B8-%EA%B0%80%EC%84%A4-%EA%B2%80%EC%A0%95)** (동일 집단 내 대응표본 간 평균 비교)
 8. **[비모수적 가설 검정](https://github.com/uowol/Kaggle-Data-Analysis/wiki/1.8.-%EB%B9%84%EB%AA%A8%EC%88%98%EC%A0%81-%EA%B0%80%EC%84%A4-%EA%B2%80%EC%A0%95)** (Wilcoxon 검정, Mann-Whitney U 검정 등)
 9. **[카이제곱 검정](https://github.com/uowol/Kaggle-Data-Analysis/wiki/1.9.-%EC%B9%B4%EC%9D%B4%EC%A0%9C%EA%B3%B1-%EA%B2%80%EC%A0%95)** (독립성 검정, 적합도 검정)
-a. **[ANOVA, 분산분석](https://github.com/uowol/Kaggle-Data-Analysis/wiki/1.a.-ANOVA,-%EB%B6%84%EC%82%B0%EB%B6%84%EC%84%9D)** (단일 요인 및 다중 요인)
-b. **[데이터 변환](https://github.com/uowol/Kaggle-Data-Analysis/wiki/1.b.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%80%ED%99%98)** (로그 변환, 제곱근 변환, 역변환, 박스-콕스 변환, Z-점수 표준화 등)
+10. **[ANOVA, 분산분석](https://github.com/uowol/Kaggle-Data-Analysis/wiki/1.a.-ANOVA,-%EB%B6%84%EC%82%B0%EB%B6%84%EC%84%9D)** (단일 요인 및 다중 요인)
+11. **[데이터 변환](https://github.com/uowol/Kaggle-Data-Analysis/wiki/1.b.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%80%ED%99%98)** (로그 변환, 제곱근 변환, 역변환, 박스-콕스 변환, Z-점수 표준화 등)
 
 ### Data Contents
 1. **[EDA, 데이터 살펴보기](https://github.com/uowol/Kaggle-Data-Analysis/wiki/2.1.-EDA,-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%82%B4%ED%8E%B4%EB%B3%B4%EA%B8%B0)** (통계량, 히스토그램, 박스플롯, KDE 등)
