@@ -26,3 +26,4 @@
 2. **[데이터 이상 탐지](https://github.com/uowol/Kaggle-Data-Analysis/wiki/3.2.-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B4%EC%83%81-%ED%83%90%EC%A7%80)** (IQR, Z-score, Isolation Forest, DBSCAN 등)
 3. **[텍스트 데이터 처리](https://github.com/uowol/Kaggle-Data-Analysis/wiki/3.3.-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%B2%98%EB%A6%AC)** (토큰화, 불용어 제거, 단어 임베딩 생성 등)
 4. [**Game Developer가 알아야하는 3가지 통계적 검정 방법 영상 리뷰**](https://github.com/uowol/Kaggle-Data-Analysis/wiki/3.4.-Game-Developer%EA%B0%80-%EC%95%8C%EC%95%84%EC%95%BC%ED%95%98%EB%8A%94-3%EA%B0%80%EC%A7%80-%ED%86%B5%EA%B3%84%EC%A0%81-%EA%B2%80%EC%A0%95-%EB%B0%A9%EB%B2%95-%EC%98%81%EC%83%81-%EB%A6%AC%EB%B7%B0)
+5. **게임 데이터 분석의 노하우 책 리뷰**
